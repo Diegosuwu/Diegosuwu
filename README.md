@@ -1,4 +1,6 @@
-Qué onda, soy **Diego**. El ajolote de mi editor empezó como un dibujo de 16 × 16 píxeles en [iconito](https://github.com/Diegosuwu/iconito).
+[![Un ajolote con su laptop en la azotea al anochecer](azotea.png)](https://github.com/Diegosuwu/iconito)
+
+Qué onda, soy **Diego**. El ajolote de arriba empezó como un dibujo de 16 × 16 píxeles en [iconito](https://github.com/Diegosuwu/iconito).
 
 También hice [retas](https://github.com/Diegosuwu/retas) para que los dos que sí juegan no queden en el mismo equipo y [vaquita](https://github.com/Diegosuwu/vaquita) para dividir la cuenta de los tacos.
 
