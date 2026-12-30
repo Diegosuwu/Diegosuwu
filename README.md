@@ -1,8 +1,6 @@
 [![Un ajolote con su laptop en la azotea al anochecer](azotea.png)](https://github.com/Diegosuwu/iconito)
 
-Qué onda, soy **Diego**. El ajolote de arriba empezó como un dibujo de 16 × 16 píxeles en [iconito](https://github.com/Diegosuwu/iconito).
-
-También hice [retas](https://github.com/Diegosuwu/retas) para que los dos que sí juegan no queden en el mismo equipo y [vaquita](https://github.com/Diegosuwu/vaquita) para dividir la cuenta de los tacos.
+wop wop wop. yo hice el ajolotito [iconito](https://github.com/Diegosuwu/iconito)
 
 <p align="center">
   <a href="https://github.com/Diegosuwu/iconito"><img width="31.6%" alt="Iconito, editor de pixel art" src="https://raw.githubusercontent.com/Diegosuwu/iconito/main/editor.png"></a>
